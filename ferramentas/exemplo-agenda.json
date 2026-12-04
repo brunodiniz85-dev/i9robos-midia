@@ -1,0 +1,8 @@
+{"N-2026-12-04": [
+ {"k":"cover","lab":"Agenda do mercado · sex 04/12","t":"O que pode mexer com o mercado [[hoje]]","p":"Payroll nos EUA, pacote fiscal no Brasil e o Fed na semana que vem."},
+ {"k":"stat","lab":"10h30 · EUA","t":"Payroll de novembro","p":"Expectativa: cerca de [[90 mil vagas]] (outubro: 165 mil) e desemprego em 4,1%. É o último dado forte antes do Fed, que decide os juros nos dias 8 e 9."},
+ {"k":"cards","lab":"Cenários para o payroll","t":"Se vier…","items":[["FORTE (acima de 120 mil)","Dólar ↑ · juros nos EUA ↑ · ouro ↓ · S&P 500 ↓ · mini índice tende a sofrer"],["FRACO (abaixo de 50 mil)","Dólar ↓ · juros nos EUA ↓ · ouro ↑ · bolsas aliviam · mini índice pode respirar"]]},
+ {"k":"list","lab":"Brasil","t":"No radar por aqui","items":["Pacote fiscal: governo deve detalhar a 2ª etapa","Ibovespa chegou a perder os 170 mil pontos ontem","15h · Balança comercial de novembro"]},
+ {"k":"stat","lab":"Dia de payroll","t":"Volatilidade alta em minutos.","p":"É aqui que o emocional cobra caro. Robô bom já tem horário de operação, stop e limite de perda do dia definidos [[antes]] do dado sair."},
+ {"k":"cta","lab":"Mentoria I9","t":"Quer um robô que respeita as regras em dia de payroll?","p":"Jarvis na B3 e EDITH no forex, com acesso vitalício.","btn":"Comente REUNIÃO"}
+]}
